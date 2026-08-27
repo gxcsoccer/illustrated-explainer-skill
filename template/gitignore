@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+build/
+.vercel
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# Codex 出图日志，以及中间产物：叠了红圈的参考图
+logs/
+.markers/

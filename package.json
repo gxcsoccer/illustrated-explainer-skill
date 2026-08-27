@@ -1,0 +1,30 @@
+{
+  "name": "illustrated-explainer-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "可复用的「图解下钻」管线：输入主题出一页 16:9 图解，点画面任意处钻进那个位置，无限下钻。出图只用本机 Codex。",
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "scaffold": "tsx scripts/scaffold.ts",
+    "pregenerate": "tsx scripts/pregenerate.ts",
+    "preview": "tsx scripts/preview-markers.ts"
+  },
+  "dependencies": {
+    "pngjs": "7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.9",
+    "@types/pngjs": "6.0.5",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.1",
+    "next": "15.5.24",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
